@@ -1,3 +1,3 @@
-# Problem: Reverse a string
+# Problem: Count vowels in string
 
 # Write your solution here
