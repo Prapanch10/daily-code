@@ -1,3 +1,3 @@
-# Problem: Find max element in list
+# Problem: Check palindrome string
 
 # Write your solution here
